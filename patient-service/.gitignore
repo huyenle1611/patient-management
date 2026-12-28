@@ -45,6 +45,8 @@ target/
 .classpath
 .project
 .settings/
+.idea/doNotAskNotifications.xml
+.idea/vcs.xml
 
 # OS / logs / secrets
 .DS_Store
